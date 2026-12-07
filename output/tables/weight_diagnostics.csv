@@ -1,0 +1,10 @@
+Landmark,Arm,Clones at risk,Mean weight,Max weight (untruncated),% truncated,ESS,ESS / at risk (%),Top-5 clones' share of weight (%)
+Day 28 (end of grace),No steroid,3425,1.1,1.3,0.0,3418.0,99.8,0.2
+Day 28 (end of grace),Dexamethasone,40,19.1,73.6,22.5,38.6,96.4,16.3
+Day 28 (end of grace),Prednisone,351,7.9,39.2,3.4,253.5,72.2,4.5
+6 months,No steroid,1910,1.6,3.3,0.0,1814.8,95.0,0.5
+6 months,Dexamethasone,29,20.7,147.5,20.7,28.6,98.5,20.7
+6 months,Prednisone,231,8.8,37.3,5.2,166.0,71.9,6.1
+12 months,No steroid,1374,1.7,4.4,0.0,1269.3,92.4,0.8
+12 months,Dexamethasone,21,21.5,90.1,14.3,20.8,99.0,27.2
+12 months,Prednisone,169,9.4,40.9,7.7,119.9,70.9,7.8

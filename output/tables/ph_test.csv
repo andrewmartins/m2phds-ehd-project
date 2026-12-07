@@ -1,0 +1,4 @@
+covariate,Coefficient,Robust SE,HR change per e-fold time (95% CI),z,p
+Dexamethasone × log(time),-0.281,0.428,0.76 (0.33 to 1.75),-0.66,0.511
+Prednisone × log(time),-0.089,0.26,0.91 (0.55 to 1.52),-0.34,0.731
+Global (2 df),,,χ² = 13.22,,0.001

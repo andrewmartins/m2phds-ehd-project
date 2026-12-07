@@ -1,0 +1,3 @@
+covariate,exp(coef),exp(coef),exp(coef) upper 95%,p
+arm_dexa,0.495,0.495,2.282,0.367
+arm_pred,1.399,1.399,1.955,0.049

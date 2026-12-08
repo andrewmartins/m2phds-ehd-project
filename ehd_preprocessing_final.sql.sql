@@ -28,7 +28,7 @@ with params as (
     select
         'mtx'::text        as base_definition,  -- 'mtx' = MTX with or without 6-MP (main); 'both' = MTX and 6-MP (protocol, sensitivity)
         --18                 as max_age_at_diag,  -- age 0-18 at diagnosis (protocol 4.5)
-        interval '28 days' as grace,          -- grace period (vary in sensitivity analyses)
+        interval '84 days' as grace,          -- grace period (vary in sensitivity analyses)
         interval '14 days' as outcome_lag,      -- infections counted from t0 + lag (set to 0 for none)
         interval '30 days' as relapse_min_gap,  -- relapse counted from diagnosis + 30 days
         date '2026-11-01'  as end_of_data       -- same as END_OF_DATA in Python (protocol says 2025)
